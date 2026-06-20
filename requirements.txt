@@ -1,0 +1,39 @@
+# ──────────────────────────────────────────────────────────────
+# Company Knowledge RAG Agent — Python dependencies
+# Pinned versions for reproducibility. Install with:
+#   pip install -r requirements.txt
+#
+# NOTE: For Phase 1 you only strictly need `astrapy` and
+# `python-dotenv` (the connection test). The rest are listed
+# now so you install once. We'll actually use them in later phases.
+# ──────────────────────────────────────────────────────────────
+
+# --- Core: vector DB + config ---
+astrapy==1.5.2
+python-dotenv==1.0.1
+
+# --- LLM + embeddings (Gemini) ---
+google-generativeai==0.8.3
+langchain-google-genai==2.0.7
+
+# --- LangChain / LangGraph agent framework ---
+langchain==0.3.13
+langchain-core==0.3.28
+langchain-community==0.3.13
+langchain-astradb==0.5.2
+langgraph==0.2.60
+
+# --- Reranking (Cohere free tier) ---
+cohere==5.13.3
+
+# --- Document ingestion ---
+pymupdf==1.25.1          # PDF parsing (imported as `fitz`)
+python-docx==1.1.2       # Word .docx parsing
+beautifulsoup4==4.12.3   # website scraping
+requests==2.32.3
+tiktoken==0.8.0          # token counting for chunk sizes
+
+# --- API backend ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20  # file uploads in FastAPI

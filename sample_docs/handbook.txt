@@ -1,0 +1,34 @@
+Acme Corp Employee Handbook (Sample)
+
+1. Working Hours
+Acme Corp operates on a flexible schedule. Core hours are 10:00 AM to 4:00 PM,
+during which all employees are expected to be available for meetings. Outside of
+core hours, employees may start and end their day as they prefer, as long as they
+complete 40 hours per week. Remote work is permitted up to three days per week.
+
+2. Paid Time Off (PTO)
+Full-time employees accrue 20 days of paid vacation per year, plus 10 public
+holidays. PTO accrues monthly and unused days may be carried over to the next
+year, up to a maximum of 5 days. To request time off, submit a request in the HR
+portal at least two weeks in advance. Sick leave is separate and capped at 10
+days per year; a doctor's note is required for absences longer than three
+consecutive days.
+
+3. Expense Reimbursement
+Employees may be reimbursed for work-related expenses such as travel, client
+meals, and approved software subscriptions. Submit receipts through the finance
+portal within 30 days of the expense. Meals are reimbursed up to 50 dollars per
+day while travelling. Personal expenses and alcohol are not reimbursable.
+Reimbursements are paid out with the next payroll cycle after approval.
+
+4. Equipment and Security
+Each employee is issued a company laptop. Laptops must have full-disk encryption
+enabled and the company VPN installed. Passwords must be at least 12 characters
+and changed every 90 days. Do not install unapproved software. Lost or stolen
+devices must be reported to IT Security within 24 hours.
+
+5. Code of Conduct
+Acme Corp is committed to a respectful, inclusive workplace. Harassment of any
+kind is not tolerated. Concerns may be reported confidentially to the People
+team or through the anonymous ethics hotline. Violations may result in
+disciplinary action up to and including termination.

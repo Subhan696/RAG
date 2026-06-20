@@ -1,0 +1,16 @@
+Acme Corp IT Support Policy (Sample)
+
+1. Help Desk Hours
+The IT help desk is available Monday through Friday, 8:00 AM to 6:00 PM. For
+urgent issues outside these hours, use the on-call pager line. Routine requests
+should be submitted through the IT ticketing portal.
+
+2. Software Requests
+New software must be requested through the IT portal and approved by your
+manager. Approved open-source tools are listed in the internal software catalog.
+Installing unapproved software violates the security policy.
+
+3. Password Resets
+Passwords can be reset self-service through the identity portal. If you are
+locked out, contact the help desk with your employee ID. The help desk will
+never ask for your password over email or phone.
